@@ -1,0 +1,20 @@
+{
+  "exercise": "squat",
+  "viewpoint": "side",
+  "pose_estimator": "MediaPipe Pose Landmarker Full",
+  "visibility_threshold": 0.5,
+  "outlier_threshold_degrees": 25,
+  "interpolation_max_gap_frames": 3,
+  "smoothing_window_frames": 5,
+  "random_state": 42,
+  "split": {
+    "train_subjects": 15,
+    "validation_subjects": 5,
+    "test_subjects": 5
+  },
+  "random_forest": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "min_samples_leaf": 2
+  }
+}
