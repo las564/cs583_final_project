@@ -1,0 +1,11 @@
+subject,label,quality_flag,Baseline_1,Baseline_2,Actual,B1_Correct,B2_Correct,Predictions_Differ
+003,bad,Pass,Good,Good,Bad,False,False,False
+006,bad,Pass,Bad,Good,Bad,True,False,True
+012,bad,Pass,Good,Bad,Bad,False,True,True
+015,bad,Pass,Bad,Bad,Bad,True,True,False
+024,bad,Pass,Bad,Bad,Bad,True,True,False
+003,good,Pass,Bad,Bad,Good,False,False,False
+006,good,Pass,Good,Good,Good,True,True,False
+012,good,Pass,Good,Good,Good,True,True,False
+015,good,Pass,Bad,Bad,Good,False,False,False
+024,good,Pass,Good,Good,Good,True,True,False

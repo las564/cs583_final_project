@@ -1,0 +1,3 @@
+Model,Dataset,Accuracy,Precision,Recall,F1
+Baseline 1 (Knee Only),Validation,0.6,0.6,0.6,0.6
+Baseline 2 (Knee+Hip+Trunk),Validation,0.6,0.6,0.6,0.6
