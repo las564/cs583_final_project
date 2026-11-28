@@ -11,3 +11,6 @@ Squat form classification using side-view videos.
 
 ## Results
 Work in progress.
+
+## Project Progress
+- [Technical Progress Summary](docs/technical_progress_summary.md)
