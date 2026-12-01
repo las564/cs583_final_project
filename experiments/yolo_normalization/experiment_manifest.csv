@@ -1,0 +1,4 @@
+experiment,pose_dir,checkpoint,metrics_file,normalization,model,sequence_length,epochs,batch_size,seed,val_accuracy,val_precision_good,val_recall_good,val_f1_good,checkpoint_exists,pose_count
+E1_original_yolo,yolo_clean_poses,lev_cnn_lstm_yolo_clean.pt,lev_cnn_lstm_yolo_validation_metrics.json,Original YOLO coordinates,cnn_lstm,64,30,16,42,0.5,0.5,0.75,0.6,True,40
+E2_frame_normalization,yolo_normalized_poses,lev_cnn_lstm_yolo_normalized.pt,lev_cnn_lstm_yolo_normalized_validation.json,Frame-level hip center and torso scale,cnn_lstm,64,30,16,42,0.5,0.0,0.0,0.0,True,40
+E3_stable_normalization,yolo_stable_poses,lev_cnn_lstm_yolo_stable.pt,lev_cnn_lstm_yolo_stable_validation.json,Video median torso scale and hip interpolation,cnn_lstm,64,30,16,42,0.875,0.8,1.0,0.888888888888889,True,40
